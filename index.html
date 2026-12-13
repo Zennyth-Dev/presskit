@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riftswarm press kit</title>
+<noscript><meta http-equiv="refresh" content="0;url=https://drive.google.com/file/d/1pmdYqjJSt18L05FWc8eLZzpVXGjszm6Y/view?usp=drive_link"></noscript>
+<style>body{font:16px/1.5 system-ui,sans-serif;margin:3rem auto;max-width:32rem;padding:0 1rem;color:#191919}a{color:#257de0}</style>
+</head>
+<body>
+<p>Opening the Riftswarm press kit&hellip; <a href="https://drive.google.com/file/d/1pmdYqjJSt18L05FWc8eLZzpVXGjszm6Y/view?usp=drive_link">Continue</a></p>
+<script>
+(function () {
+  var KIT = "https://drive.google.com/file/d/1pmdYqjJSt18L05FWc8eLZzpVXGjszm6Y/view?usp=drive_link";
+  var go = function () { location.replace(KIT); };
+  var c = (new URLSearchParams(location.search).get("c") || "none").toLowerCase().replace(/[^a-z0-9._-]/g, "").slice(0, 64);
+  var body = JSON.stringify({
+    api_key: "phc_Cq7xetZWXVUDQjrDyWbb8rSi3DfPfpNvHnBPsEjnj6KX",
+    event: "presskit_open",
+    distinct_id: "presskit:" + c,
+    properties: { creator: c, ua: navigator.userAgent, ref: document.referrer, $process_person_profile: false, $geoip_disable: true }
+  });
+  var url = "https://eu.i.posthog.com/i/v0/e/";
+  try {
+    if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], { type: "text/plain" }))) { setTimeout(go, 150); return; }
+  } catch (e) {}
+  setTimeout(go, 1500);
+  fetch(url, { method: "POST", body: body, keepalive: true, headers: { "Content-Type": "text/plain" } }).then(go, go);
+})();
+</script>
+</body>
+</html>
